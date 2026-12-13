@@ -21,13 +21,15 @@ Building production backend systems, multi-agent AI workflows, and quantitative 
 </p>
 
 # 💻 Tech Stack:
-[[https://skillicons.dev/icons?i=python,cpp,java,aws,fastapi,docker,postgres,mysql,mongodb,pytorch,sklearn,linux,git,postman]](https://github.com/Kaustubh-Rathi)
-
-# 📊 GitHub Stats:
 <p align="left">
-  <img style="width: 39%;" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaustubh-Rathi&theme=nightowl&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-  <img style="width: 49%;" src="https://github-readme-stats.vercel.app/api?username=Kaustubh-Rathi&theme=nightowl&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,aws,fastapi,docker,postgres,mysql,mongodb,pytorch,sklearn,linux,git,postman" alt="Tech Stack" />
 </p>
 
-## 📊 Recent Activity Graph
-[[https://github-readme-activity-graph.vercel.app/graph?username=Kaustubh-Rathi&bg_color=000000&color=ababab&line=7e00e6&point=d1d1d1&area=true&hide_border=true]](https://github.com/Kaustubh-Rathi)
+# 📊 Languages & Activity:
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaustubh-Rathi&theme=nightowl&hide_border=false&layout=compact&hide=jupyter%20notebook,html,css" alt="Top Languages" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaustubh-Rathi&bg_color=0d1117&color=ababab&line=7e00e6&point=d1d1d1&area=true&hide_border=true" alt="GitHub Activity Graph" />
+</p>
